@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student Checklist</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="logo">
+        🎓 Student Checklist
+    </div>
+
+    <div class="user-area">
+
+        <span id="studentName"></span>
+
+        <button id="logoutBtn"
+                class="logout-btn">
+            Logout
+        </button>
+
+    </div>
+
+</header>
+
+
+<main class="home-container">
+
+
+    <!-- Welcome -->
+
+    <section class="welcome">
+
+        <h1>
+            Welcome,
+            <span id="welcomeName"></span>
+            👋
+        </h1>
+
+        <p>
+            Answer the questions below to check
+            how safely you are sharing information.
+        </p>
+
+    </section>
+
+
+
+    <!-- Progress -->
+
+    <section class="progress-section">
+
+        <div class="progress-info">
+
+            <span>
+                Your Score
+            </span>
+
+            <strong id="percentage">
+                0%
+            </strong>
+
+        </div>
+
+
+        <div class="progress-bar">
+
+            <div id="progress"
+                 class="progress">
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Questions -->
+
+    <section class="checklist-section">
+
+        <h2>
+            📋 Information Sharing Checklist
+        </h2>
+
+        <p class="instruction">
+            Answer every question with Yes or No.
+            Each correct answer gives you 1 point.
+        </p>
+
+
+        <div id="checklist"></div>
+
+
+
+        <!-- Result -->
+
+        <div class="result">
+
+            <h2>
+                Your Result
+            </h2>
+
+
+            <div id="resultPercentage">
+                0%
+            </div>
+
+
+            <p id="scoreText">
+                Score: 0 / 7
+            </p>
+
+
+            <p id="resultMessage">
+                Please answer all questions.
+            </p>
+
+        </div>
+
+
+        <button id="resetBtn"
+                class="reset-btn">
+
+            Reset Answers
+
+        </button>
+
+    </section>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
