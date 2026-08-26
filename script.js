@@ -193,7 +193,7 @@ if (checklist) {
     ) {
 
         window.location.href =
-            "login.html";
+            "index.html";
 
     } else {
 
@@ -617,7 +617,7 @@ if (checklist) {
 
 
                     window.location.href =
-                        "login.html";
+                        "index.html";
 
                 }
             );
