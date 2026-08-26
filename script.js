@@ -74,7 +74,7 @@ if (signupForm) {
 
 
             window.location.href =
-                "login.html";
+                "index.html";
 
         }
     );
